@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rick & Morty – Katalog postaci</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <section class="filters">
+        <div class="search-box">
+          <label for="search">Filtry:</label>
+          <input type="text" id="search" placeholder="Wyszukaj po nazwie..." />
+        </div>
+
+        <div class="status-filters">
+          <label
+            ><input type="radio" name="status" value="alive" checked />
+            Żywy</label
+          >
+          <label
+            ><input type="radio" name="status" value="dead" /> Martwy</label
+          >
+          <label
+            ><input type="radio" name="status" value="unknown" />
+            Nieznany</label
+          >
+        </div>
+      </section>
+
+      <main id="characters" class="characters"></main>
+
+      <div class="pagination">
+        <button id="prev" disabled>&larr;</button>
+        <span id="pageInfo"></span>
+        <button id="next">&rarr;</button>
+      </div>
+    </div>
+    <div class="add-character">
+      <h2>Dodaj nową postać</h2>
+      <form id="addForm">
+        <input type="text" id="name" placeholder="Nazwa" required />
+        <!-- selekt na Alive, Dead, Unknown -->
+        <select id="status" required>
+          <option value="alive">Alive</option>
+          <option value="dead">Dead</option>
+          <option value="unknown">Unknown</option>
+        </select>
+        <input type="text" id="species" placeholder="Gatunek" required />
+        <button type="submit">Dodaj</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

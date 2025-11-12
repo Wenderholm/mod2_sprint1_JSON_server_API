@@ -1,0 +1,151 @@
+{
+  "characters": [
+    {
+      "id": "1",
+      "name": "Rick Sanchez",
+      "status": "alive",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/1.jpeg"
+    },
+    {
+      "id": "2",
+      "name": "Morty Smith",
+      "status": "alive",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/2.jpeg"
+    },
+    {
+      "id": "5",
+      "name": "Jerry Smith",
+      "status": "alive",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/5.jpeg"
+    },
+    {
+      "id": "8",
+      "name": "Adjudicator Rick",
+      "status": "dead",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/8.jpeg"
+    },
+    {
+      "id": "11",
+      "name": "Albert Einstein",
+      "status": "dead",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/11.jpeg"
+    },
+    {
+      "id": "12",
+      "name": "Alexander",
+      "status": "dead",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/12.jpeg"
+    },
+    {
+      "id": "13",
+      "name": "Alien Googah",
+      "status": "unknown",
+      "species": "Alien",
+      "image": "https://rickandmortyapi.com/api/character/avatar/13.jpeg"
+    },
+    {
+      "id": "14",
+      "name": "Alien Morty",
+      "status": "unknown",
+      "species": "Alien",
+      "image": "https://rickandmortyapi.com/api/character/avatar/14.jpeg"
+    },
+    {
+      "id": "15",
+      "name": "Alien Rick",
+      "status": "unknown",
+      "species": "Alien",
+      "image": "https://rickandmortyapi.com/api/character/avatar/15.jpeg"
+    },
+    {
+      "id": "16",
+      "name": "Amish Cyborg",
+      "status": "dead",
+      "species": "Alien",
+      "image": "https://rickandmortyapi.com/api/character/avatar/16.jpeg"
+    },
+    {
+      "id": "17",
+      "name": "Annie",
+      "status": "alive",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/17.jpeg"
+    },
+    {
+      "id": "19",
+      "name": "Antenna Rick",
+      "status": "unknown",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/19.jpeg"
+    },
+    {
+      "id": "20",
+      "name": "Ants Johnson",
+      "status": "dead",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/20.jpeg"
+    },
+    {
+      "id": "21",
+      "name": "nowa 1 ",
+      "status": "dead",
+      "species": "HUMANUS",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg"
+    },
+    {
+      "id": "22",
+      "name": "nowy",
+      "status": "unknown",
+      "species": "aaa",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg"
+    },
+    {
+      "id": "23",
+      "name": "nowy 2 ",
+      "status": "unknown",
+      "species": "sdsdas",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg"
+    },
+    {
+      "id": "24",
+      "name": "Przemek",
+      "status": "dead",
+      "species": "human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg"
+    },
+    {
+      "name": "Jony Woo",
+      "status": "alive",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg",
+      "id": "25"
+    },
+    {
+      "name": "Jan Clode ",
+      "status": "alive",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg",
+      "id": "26"
+    },
+    {
+      "name": "Romek",
+      "status": "alive",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg",
+      "id": "27"
+    },
+    {
+      "id": "2064",
+      "name": "Transfer",
+      "status": "alive",
+      "species": "Human",
+      "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg"
+    }
+  ]
+}
